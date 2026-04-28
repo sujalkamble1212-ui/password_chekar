@@ -75,12 +75,13 @@ password-checker/
 
 ---
 
-## ▶️ How to Run
+## 🌐 Live Demo
 
-1. Download or clone the repository
-2. Open `index.html` in your browser
+👉 https://braingrid-ai.netlify.app/
 
 ---
+
+
 
 ## 💡 Example
 
