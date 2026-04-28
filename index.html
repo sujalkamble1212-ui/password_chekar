@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Password Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+  <h2>🔐 Password Pro</h2>
+
+  <div class="input-group">
+    <input type="password" id="password" placeholder="Enter password">
+    <button onclick="togglePassword()">👁</button>
+  </div>
+
+  <div class="bar">
+    <div id="strengthBar"></div>
+  </div>
+
+  <div id="strengthText">Strength: </div>
+
+  <!-- Crack Time -->
+  <div id="crackTime"></div>
+
+  <!-- RULES -->
+  <ul class="rules">
+    <li id="length">✔ At least 6 characters</li>
+    <li id="upper">✔ Uppercase letter</li>
+    <li id="number">✔ Number</li>
+    <li id="symbol">✔ Special character</li>
+  </ul>
+
+  <!-- ACTIONS -->
+  <div class="actions">
+    <button onclick="copyPassword()">Copy</button>
+    <button onclick="generatePassword()">Generate</button>
+  </div>
+
+  <div id="suggestion"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
