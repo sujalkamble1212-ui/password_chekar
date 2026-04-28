@@ -94,8 +94,9 @@ password-checker/
 ---
 
 ## 📸 Preview
+<img width="1134" height="835" alt="image" src="https://github.com/user-attachments/assets/4129606e-f942-4a56-bb5a-d1423340d5a2" />
 
-(Add your project screenshot here)
+
 
 ---
 
