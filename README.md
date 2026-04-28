@@ -77,7 +77,7 @@ password-checker/
 
 ## 🌐 Live Demo
 
-👉 https://braingrid-ai.netlify.app/
+👉 https://crackmeter.netlify.app/
 
 ---
 
